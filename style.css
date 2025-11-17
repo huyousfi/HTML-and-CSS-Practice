@@ -1,0 +1,50 @@
+div.box{
+    height: 500px;
+    width: 300px;
+    background-color: #bbbbaa;
+}
+
+p.par{
+    height: 75%;
+    width: 75%;
+    background-color: #0088dd;
+}
+table{
+    /* border-collapse: collapse; */
+    /* width: 100%; */
+    /* table-layout: fixed; */
+    border-spacing: 5px 5px;
+}
+
+td.description{
+    min-width: 450px;
+    max-width: 659px;
+    text-align: left;
+    padding: 5px;
+    margin:0px;
+    ;
+}
+th{
+    text-align: left;
+    padding-left: 10px;
+    letter-spacing: 0.1em;
+    font-size: 20px;
+    border-bottom: 2px solid black;
+    border-top: 1px solid #efefef;
+}
+td, th{
+    border-bottom: 1px solid #999;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    background: #efefef;
+    /* empty-cells: hide; */
+}
+
+th:hover {
+    background: #ddd;
+    cursor: pointer;
+}
+td:hover {
+    background: #ddd;
+    cursor:cell;
+}

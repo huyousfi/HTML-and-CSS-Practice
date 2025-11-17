@@ -1,0 +1,62 @@
+h1 {
+    text-align: center;
+    position:relative;
+    margin: 50px;
+    display: block;
+
+}
+.listStyle {
+    list-style: circle inside;
+}
+.des-par{
+    width: 400px;
+    text-align: justify;
+    word-spacing: 1.87px;
+}
+.parent{
+    border: 2px solid black;
+    padding: 10px;
+    margin: 10px;
+    display: flex;
+    gap: 20px ;
+}
+
+table, td {
+    border: 1px solid rgb(233, 229, 229);
+    border-collapse: collapse;
+    padding: 5px;
+}
+table {
+    width: 80%;
+    margin: auto;
+    margin-top: 20px;
+}
+p{
+    text-align: justify;
+    width: 500px;
+/* float: left;
+margin: 5px;
+padding: 5px;
+background-color: #efefef;} */
+}
+#post-relative{
+    color: red;
+    /* position: relative; */
+    left: 70px;
+    /* top: 10px; */
+    bottom: 10px;
+    /* right: 20px; */
+    /* text-align: center; */
+    width: 500px;
+}
+blockquote {
+float: left;
+width: 400px;
+font-size: 130%;
+font-style: italic;
+font-family: Georgia, Times, serif;
+margin: 0px 0px 10px 10px;
+padding: 10px;
+border-top: 1px solid #665544;
+border-bottom: 1px solid #665544;
+}
